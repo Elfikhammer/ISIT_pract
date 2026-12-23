@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title HandwritingAI 5.0
+title DigitVision AI
 
 if not exist ".venv\Scripts\python.exe" (
     echo ERROR: Python environment not found.
